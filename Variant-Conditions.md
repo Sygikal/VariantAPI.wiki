@@ -9,6 +9,7 @@ Conditions are defined in the `conditions` array in the variant json. They will 
 }
 ```
 `type`: The id of the condition.
+`exclusive`: Boolean. Default `false`. If this is true and the condition passes, then the API will skip random selection and this will be the only variant. Good for breeding.
 
 # Biome
 ID: `variantapi:biome_condition`
