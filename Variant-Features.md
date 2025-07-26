@@ -1,1 +1,65 @@
-sad
+This is a list of features that you variant can use. 
+Features are initialized on the server, and then sent to and handled by the client. So you probably shouldn't use them to reference classes that are only on the client.
+
+Features are defined in the `features` array in the variant json. They will look something like this:
+```
+{
+    "type": <feature id>,
+    ... feature args
+}
+```
+`type`: The id of the feature.
+
+# Custom Eyes
+ID: `variantapi:custom_eyes_feature`
+
+Args:
+- `texture` (Identifier): The texture to render as part of the `EyesFeatureRenderer`
+
+This feature is only to be used on entities that have the `EyesFeatureRenderer` (Which is currently Spiders, Endermen, and Phantoms)
+to specify their eye texture, if you would like custom eyes on another entity use a variant overlay.
+
+# Custom Lighting
+ID: `variantapi:custom_lighting_feature`
+
+Args:
+- `light` (Integer): The light level the variant texture should render as. (Can be used to basically make it emissive)
+
+# Custom Render Layer
+ID: `variantapi:custom_render_layer_feature`
+
+Args:
+- `layer` (String to Enum): Accepts the following values:
+   - `"EYES"`: Will render the texture using the eyes layer
+   - `"ENTITY_ALPHA"`: Renders the texture without shading
+   - `"ENTITY_CUTOUT_NO_CULL"`: This is the default
+
+# Custom Sheared Wool
+ID: `variantapi:custom_sheared_wool_feature`
+
+Args:
+- `texture` (Identifier): The texture that will be color according to the sheeps color
+
+This is used to give sheeps their dyed color even when they are sheared.
+
+# Custom Wool
+ID: `variantapi:custom_wool_feature`
+
+Args:
+- `texture` (Identifier): The texture to use for custom wool (as the default is the vanilla one)
+
+# Horns
+ID: `variantapi:horns_feature`
+
+Args:
+- `texture` (Identifier): The texture to be applied to the sheeps horn
+- `color` (Integer): Optional. Defaults to -1 to use texture color. The color for the horn
+
+# Wolf Textures
+ID: `variantapi:wolf_textures`
+
+Args:
+- `tame` (Identifier): Texture for the tamed wolf
+- `angry` (Identifier): Texture for the angry wolf
+
+When specifying a variant for a wolf, the default texture will be used as the wild texture.
