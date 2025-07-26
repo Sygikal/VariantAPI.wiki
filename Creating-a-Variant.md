@@ -29,4 +29,4 @@ Simply create a datapack and a json file with the following:
 - `texture`: The texture of the variant
 - `weight`: How likely this variant is to be selected, the higher the weight, the higher the chance.
 - `conditions`: Optional. Array of conditions that must be met for the variant to be selected. You can find more info [here](https://github.com/Sygikal/VariantAPI/wiki/Variant-Conditions).
-- `features`: Optional. Array of features that the variant will have. Basically used to define variables. You can find more info here.
+- `features`: Optional. Array of features that the variant will have. Basically used to define variables. You can find more info [here](https://github.com/Sygikal/VariantAPI/wiki/Variant-Features).
