@@ -63,3 +63,39 @@ Args:
 - `angry` (Identifier): Texture for the angry wolf
 
 When specifying a variant for a wolf, the default texture will be used as the wild texture.
+
+# Display Name
+ID: `variantapi:display_name`
+
+Args:
+- `translate_key` (String): This is the translation key that will be used for the new name of the mob (Shows up in Death messages and mods like jade)
+
+# (SERVER) Daylight Immunity
+ID: `variantapi:daylight_immune`
+
+No arguments for this one. It will tell the server not to set the entity on fire if they are in the sun.
+
+# (SERVER) Explosion Radius (Creeper only)
+ID: `variantapi:explosion_radius`
+
+Args:
+- `radius` (float): The radius in blocks for the explosion.
+
+# (SERVER) Attribute
+ID: `variantapi:attributes`
+
+Args:
+- `attributes` (Object Array): These are the attributes to be applied to the entity when it is spawned (or synced).
+     - `type` (Identifier): The id of the attributes (e.g. `minecraft:generic.armor`)
+     - `value` (Integer): The value to modify the attribute by.
+     - `operation` (String): `ADDITION`, `MULTIPLY_BASE`, or `MULTIPLY_TOTAL`. Tells the server how to handle the `value`.
+
+# (SERVER) Custom Sounds
+ID: `variantapi:custom_sounds`
+
+Args:
+- `sound_map` (Object Array): This is a map of what to replace the default sound with.
+     - `from`: The vanilla (or default) sound (e.g. `minecraft:entity.zombie.ambient`)
+     - `to`: The new sound event
+     - `volume` (Optional float): The volume to play the sound at, defaults to whatever vanilla was going to do
+     - `pitch` (Optional float): The pitch to play the sound at, defaults to whatever vanilla was going to do
