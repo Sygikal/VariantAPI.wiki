@@ -99,3 +99,5 @@ Args:
      - `to`: The new sound event
      - `volume` (Optional float): The volume to play the sound at, defaults to whatever vanilla was going to do
      - `pitch` (Optional float): The pitch to play the sound at, defaults to whatever vanilla was going to do
+
+Note: Not all sounds can be replaced, if the entity calls the sound from its own class and not the `Entity` class this will not work
