@@ -75,6 +75,12 @@ ID: `variantapi:daylight_immune`
 
 No arguments for this one. It will tell the server not to set the entity on fire if they are in the sun.
 
+# (SERVER) Water Affinity
+ID: `variantapi:water_affinity`
+
+Args:
+- `sensitive_to_water` (Boolean): Can be used to specify whether the variant should take damage on contact with water
+
 # (SERVER) Explosion Radius (Creeper only)
 ID: `variantapi:explosion_radius`
 
