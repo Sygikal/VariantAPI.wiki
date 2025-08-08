@@ -81,6 +81,12 @@ ID: `variantapi:water_affinity`
 Args:
 - `sensitive_to_water` (Boolean): Can be used to specify whether the variant should take damage on contact with water
 
+# (SERVER) Fire Affinity
+ID: `variantapi:fire_affinity`
+
+Args:
+- `immune_to_fire` (Boolean): Can be used to specify whether the variant should take damage on contact with fire
+
 # (SERVER) Explosion Radius (Creeper only)
 ID: `variantapi:explosion_radius`
 
@@ -107,3 +113,9 @@ Args:
      - `pitch` (Optional float): The pitch to play the sound at, defaults to whatever vanilla was going to do
 
 Note: Not all sounds can be replaced, if the entity calls the sound from its own class and not the `Entity` class this will not work
+
+# (SEVRER) Custom Loot table
+ID: `variantapi:custom_loot_table`
+
+Args:
+- `loot_table_id` (Identifier): The location of the loot table to drop when the variant is killed.
