@@ -19,6 +19,15 @@ Args:
 This feature is only to be used on entities that have the `EyesFeatureRenderer` (Which is currently Spiders, Endermen, and Phantoms)
 to specify their eye texture, if you would like custom eyes on another entity use a variant overlay.
 
+# Slime Overlay
+ID: `variantapi:slime_overlay`
+
+Args:
+- `texture` (Identifier): The texture to render as over the slime (its gel stuff)
+
+This feature is only to be used on entities that have the `SlimeOverlayFeatureRenderer` (Which is just the slime)
+to specify their goop texture, otherwise its just normal green.
+
 # Custom Lighting
 ID: `variantapi:custom_lighting_feature`
 
