@@ -19,6 +19,14 @@ Args:
 
 Defines which biomes a variant can spawn in.
 
+# Structure
+ID: `variantapi:structure_condition`
+
+Args:
+- `strucure` (Identifier): Can be raw structure or structure tag
+
+Defines structures that the variant should spawn in
+
 # Breeding
 ID: `variantapi:breeding_condition`
 
